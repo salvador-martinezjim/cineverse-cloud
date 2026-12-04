@@ -1,0 +1,26 @@
+# Levanta MongoDB y Neo4j en local:  docker compose up -d
+# Detener:                            docker compose down
+# Borrar también los datos:           docker compose down -v
+services:
+  mongo:
+    image: mongo:7
+    container_name: cineverse_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: cineverse_neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser: http://localhost:7474
+      - "7687:7687"   # Bolt (lo usa Python)
+    environment:
+      - NEO4J_AUTH=neo4j/cineverse123
+    volumes:
+      - neo4j_data:/data
+
+volumes:
+  mongo_data:
+  neo4j_data:

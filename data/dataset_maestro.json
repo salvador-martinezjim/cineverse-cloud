@@ -1,0 +1,79 @@
+{
+  "_descripcion": "Fuente única de verdad de CineVerse Cloud. Todos los módulos (XML, MongoDB, Neo4j, integración) usan estos mismos IDs. Si cambias algo aquí, avisa a tu compañero.",
+
+  "personas": [
+    { "id": "per_001", "nombre": "Valeria Montes",  "pais": "MX", "premio": "Ariel a Mejor Dirección" },
+    { "id": "per_002", "nombre": "Kenji Arakawa",   "pais": "JP", "premio": "Gran Premio Sitges" },
+    { "id": "per_003", "nombre": "Marcus Hale",     "pais": "US", "premio": null },
+    { "id": "per_004", "nombre": "Lucía Ferrer",    "pais": "ES", "premio": "Goya a Mejor Dirección" },
+    { "id": "per_005", "nombre": "Daniel Okafor",   "pais": "UK", "premio": null },
+    { "id": "per_006", "nombre": "Tomás Rivera",    "pais": "MX", "premio": null },
+    { "id": "per_007", "nombre": "Ingrid Solberg",  "pais": "NO", "premio": "Méliès d'Or Fantasporto" },
+    { "id": "per_008", "nombre": "Sofía Lima",      "pais": "BR", "premio": null },
+    { "id": "per_101", "nombre": "Andrea Salas",    "pais": "MX", "premio": null },
+    { "id": "per_102", "nombre": "Rafael Duarte",   "pais": "ES", "premio": null },
+    { "id": "per_103", "nombre": "Mei Tanaka",      "pais": "JP", "premio": null },
+    { "id": "per_104", "nombre": "Owen Brooks",     "pais": "US", "premio": null },
+    { "id": "per_105", "nombre": "Carla Benítez",   "pais": "AR", "premio": null },
+    { "id": "per_106", "nombre": "Nils Berg",       "pais": "NO", "premio": null }
+  ],
+
+  "generos": ["Sci-Fi", "Drama", "Thriller", "Aventura", "Acción", "Romance", "Comedia", "Terror", "Documental"],
+
+  "distribuidoras": [
+    { "id": "dist_and", "nombre": "Andromeda Pictures", "formato_feed": "atributos" },
+    { "id": "dist_kai", "nombre": "Kaiju Media",        "formato_feed": "elementos anidados" },
+    { "id": "dist_ibe", "nombre": "Iberia Films",       "formato_feed": "elementos planos" },
+    { "id": "dist_nor", "nombre": "Northlight Studios", "formato_feed": "atributos" },
+    { "id": "dist_cac", "nombre": "Cactus Films",       "formato_feed": "elementos planos" }
+  ],
+
+  "peliculas": [
+    { "id": "mov_001", "titulo": "Órbita Silenciosa",     "anio": 2023, "generos": ["Sci-Fi", "Drama"],      "director": "per_001", "calificacion_critica": 8.7, "duracion_min": 132, "distribuidora": "dist_and", "resolucion": "4K-HDR",   "audio": ["en-US", "es-MX"],          "reparto": [["per_101", "Comandante Reyes"], ["per_104", "Dr. Holt"]],           "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_002", "titulo": "Neón Distante",          "anio": 2021, "generos": ["Sci-Fi", "Thriller"],   "director": "per_002", "calificacion_critica": 7.9, "duracion_min": 118, "distribuidora": "dist_kai", "resolucion": "4K-HDR",   "audio": ["ja-JP", "en-US"],          "reparto": [["per_103", "Aiko"], ["per_104", "Agente Cole"]],                    "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_003", "titulo": "La Última Frontera",     "anio": 2019, "generos": ["Sci-Fi", "Aventura"],   "director": "per_003", "calificacion_critica": 6.8, "duracion_min": 125, "distribuidora": "dist_and", "resolucion": "HD-1080p", "audio": ["en-US", "es-MX"],          "reparto": [["per_104", "Capitán Ward"], ["per_105", "Lena"]],                   "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_004", "titulo": "Raíces de Fuego",        "anio": 2022, "generos": ["Drama"],                "director": "per_004", "calificacion_critica": 8.2, "duracion_min": 110, "distribuidora": "dist_ibe", "resolucion": "4K-HDR",   "audio": ["es-ES", "es-MX"],          "reparto": [["per_102", "Joaquín"], ["per_105", "Marta"]],                       "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_005", "titulo": "Código Fantasma",        "anio": 2024, "generos": ["Thriller", "Acción"],   "director": "per_005", "calificacion_critica": 7.1, "duracion_min": 104, "distribuidora": "dist_nor", "resolucion": "4K-HDR",   "audio": ["en-US", "es-MX"],          "reparto": [["per_104", "Ethan Vale"], ["per_101", "Inspectora Ríos"]],          "en_feed_xml": false, "en_semillas": true },
+    { "id": "mov_006", "titulo": "Jardines de Marte",      "anio": 2020, "generos": ["Sci-Fi", "Romance"],    "director": "per_001", "calificacion_critica": 7.6, "duracion_min": 115, "distribuidora": "dist_and", "resolucion": "HD-1080p", "audio": ["es-MX", "en-US"],          "reparto": [["per_101", "Inés"], ["per_102", "Pablo"]],                          "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_007", "titulo": "El Ruido de la Ciudad",  "anio": 2018, "generos": ["Comedia"],              "director": "per_006", "calificacion_critica": 6.5, "duracion_min": 95,  "distribuidora": "dist_cac", "resolucion": "HD-1080p", "audio": ["es-MX"],                   "reparto": [["per_101", "Lupita"], ["per_105", "Doña Chela"]],                   "en_feed_xml": false, "en_semillas": true },
+    { "id": "mov_008", "titulo": "Sombras del Ártico",     "anio": 2023, "generos": ["Terror", "Thriller"],   "director": "per_007", "calificacion_critica": 7.4, "duracion_min": 101, "distribuidora": "dist_nor", "resolucion": "4K-HDR",   "audio": ["en-US", "no-NO"],          "reparto": [["per_106", "Erik"], ["per_104", "Sam"]],                            "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_009", "titulo": "Cartas a Medianoche",    "anio": 2017, "generos": ["Romance", "Drama"],     "director": "per_004", "calificacion_critica": 8.0, "duracion_min": 108, "distribuidora": "dist_ibe", "resolucion": "HD-1080p", "audio": ["es-ES"],                   "reparto": [["per_102", "Andrés"], ["per_105", "Clara"]],                        "en_feed_xml": false, "en_semillas": true },
+    { "id": "mov_010", "titulo": "Protocolo Génesis",      "anio": 2025, "generos": ["Sci-Fi", "Acción"],     "director": "per_005", "calificacion_critica": 6.9, "duracion_min": 122, "distribuidora": "dist_nor", "resolucion": "4K-HDR",   "audio": ["en-US", "es-MX"],          "reparto": [["per_104", "Kane"], ["per_103", "Dra. Sato"]],                      "en_feed_xml": true,  "en_semillas": true },
+    { "id": "mov_011", "titulo": "Mareas",                 "anio": 2016, "generos": ["Documental"],           "director": "per_008", "calificacion_critica": 8.4, "duracion_min": 88,  "distribuidora": "dist_cac", "resolucion": "4K-HDR",   "audio": ["pt-BR", "es-MX"],          "reparto": [],                                                                   "en_feed_xml": false, "en_semillas": true },
+    { "id": "mov_012", "titulo": "Horizonte Cuántico",     "anio": 2026, "generos": ["Sci-Fi", "Drama"],      "director": "per_002", "calificacion_critica": 9.1, "duracion_min": 140, "distribuidora": "dist_kai", "resolucion": "4K-HDR",   "audio": ["en-US", "es-MX", "ja-JP"], "reparto": [["per_103", "Yuki"], ["per_101", "Dra. Méndez"]],                    "en_feed_xml": true,  "en_semillas": false, "_nota": "Estreno reservado para la demo del Módulo 5: solo existe en el XML. El script de integración lo inserta en MongoDB y Neo4j." }
+  ],
+
+  "usuarios": [
+    { "id": "usr_001", "nombre": "Ana López",        "email": "ana.lopez@mail.com",      "pais": "MX", "plan": "premium" },
+    { "id": "usr_002", "nombre": "Bruno Díaz",       "email": "bruno.diaz@mail.com",     "pais": "MX", "plan": "basico" },
+    { "id": "usr_003", "nombre": "Camila Torres",    "email": "camila.torres@mail.com",  "pais": "CO", "plan": "premium" },
+    { "id": "usr_004", "nombre": "Diego Ramírez",    "email": "diego.ramirez@mail.com",  "pais": "AR", "plan": "estandar" },
+    { "id": "usr_005", "nombre": "Elena García",     "email": "elena.garcia@mail.com",   "pais": "ES", "plan": "premium" },
+    { "id": "usr_006", "nombre": "Fernando Ruiz",    "email": "fernando.ruiz@mail.com",  "pais": "MX", "plan": "estandar" },
+    { "id": "usr_007", "nombre": "Gabriela Mendoza", "email": "gaby.mendoza@mail.com",   "pais": "US", "plan": "basico" },
+    { "id": "usr_008", "nombre": "Hugo Castillo",    "email": "hugo.castillo@mail.com",  "pais": "ES", "plan": "premium" },
+    { "id": "usr_009", "nombre": "Isabel Navarro",   "email": "isabel.navarro@mail.com", "pais": "AR", "plan": "estandar" },
+    { "id": "usr_010", "nombre": "Javier Ortega",    "email": "javier.ortega@mail.com",  "pais": "CO", "plan": "basico" }
+  ],
+
+  "sigue_a": [
+    ["usr_001", "usr_002"], ["usr_001", "usr_003"], ["usr_001", "usr_004"],
+    ["usr_002", "usr_005"], ["usr_003", "usr_006"], ["usr_004", "usr_001"],
+    ["usr_005", "usr_007"], ["usr_006", "usr_008"], ["usr_007", "usr_009"],
+    ["usr_008", "usr_010"], ["usr_009", "usr_001"]
+  ],
+
+  "_interacciones_formato": "[usuario, pelicula, calificacion 1-5 o null]. Cada interacción es un WATCHED en Neo4j y al menos una playback_session en MongoDB.",
+  "interacciones": [
+    ["usr_001", "mov_001", 5], ["usr_001", "mov_004", 4],
+    ["usr_002", "mov_001", 5], ["usr_002", "mov_002", 4], ["usr_002", "mov_007", 2],
+    ["usr_003", "mov_004", 4], ["usr_003", "mov_011", 5], ["usr_003", "mov_006", 3],
+    ["usr_004", "mov_002", 5], ["usr_004", "mov_009", 4], ["usr_004", "mov_005", 3],
+    ["usr_005", "mov_003", 3], ["usr_005", "mov_008", 4], ["usr_005", "mov_010", 2],
+    ["usr_006", "mov_001", 4], ["usr_006", "mov_005", 5], ["usr_006", "mov_011", 4],
+    ["usr_007", "mov_002", 4], ["usr_007", "mov_008", 5],
+    ["usr_008", "mov_009", 5], ["usr_008", "mov_003", 2], ["usr_008", "mov_006", 4],
+    ["usr_009", "mov_010", 3], ["usr_009", "mov_001", 5],
+    ["usr_010", "mov_007", 4], ["usr_010", "mov_011", 5]
+  ]
+}

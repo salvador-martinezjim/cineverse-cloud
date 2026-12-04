@@ -1,0 +1,5 @@
+pymongo>=4.6
+neo4j>=5.20
+python-dotenv>=1.0
+lxml>=5.0
+saxonche>=12.5
