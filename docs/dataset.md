@@ -21,6 +21,7 @@ Todo sale de `data/dataset_maestro.json`. **Ningún módulo inventa datos propio
 
 - **XML** = aparece en `syndication_feed.xml` (8 películas de 4 distribuidoras).
 - **Semilla** = se carga directamente en MongoDB y Neo4j (11 películas).
+- **Dolby Atmos** (`audio_atmos` en el JSON): mov_001 en-US · mov_002 ja-JP · mov_004 es-ES · mov_005, mov_010 y mov_012 en-US + es-MX · mov_008 en-US · mov_011 pt-BR + es-MX. Las demás pistas son Dolby Digital 5.1.
 - **mov_012** es el estreno reservado para la demo: solo vive en el XML. El script de integración lo lee, lo inserta en MongoDB, crea su nodo en Neo4j y hace que aparezca en la recomendación.
 
 ## Usuarios (10) y red social
