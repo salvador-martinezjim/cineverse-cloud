@@ -10,7 +10,7 @@
     },
     "queryHash": "2F6D000C",
     "planCacheKey": "6E45C677",
-    "optimizationTimeMillis": 1,
+    "optimizationTimeMillis": 4,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -48,13 +48,13 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 3,
-    "executionTimeMillis": 4,
+    "executionTimeMillis": 10,
     "totalKeysExamined": 3,
     "totalDocsExamined": 3,
     "executionStages": {
       "stage": "FETCH",
       "nReturned": 3,
-      "executionTimeMillisEstimate": 0,
+      "executionTimeMillisEstimate": 7,
       "works": 4,
       "advanced": 3,
       "needTime": 0,
@@ -67,7 +67,7 @@
       "inputStage": {
         "stage": "IXSCAN",
         "nReturned": 3,
-        "executionTimeMillisEstimate": 0,
+        "executionTimeMillisEstimate": 7,
         "works": 4,
         "advanced": 3,
         "needTime": 0,
