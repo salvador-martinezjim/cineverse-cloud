@@ -1,0 +1,136 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cineverse_db.playback_sessions",
+    "indexFilterSet": false,
+    "parsedQuery": {
+      "user_id": {
+        "$eq": "usr_001"
+      }
+    },
+    "queryHash": "2F6D000C",
+    "planCacheKey": "6E45C677",
+    "optimizationTimeMillis": 4,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "winningPlan": {
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "user_id": 1,
+          "started_at": -1
+        },
+        "indexName": "idx_user_started",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "user_id": [],
+          "started_at": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "user_id": [
+            "[\"usr_001\", \"usr_001\"]"
+          ],
+          "started_at": [
+            "[MaxKey, MinKey]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 3,
+    "executionTimeMillis": 10,
+    "totalKeysExamined": 3,
+    "totalDocsExamined": 3,
+    "executionStages": {
+      "stage": "FETCH",
+      "nReturned": 3,
+      "executionTimeMillisEstimate": 7,
+      "works": 4,
+      "advanced": 3,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 3,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 7,
+        "works": 4,
+        "advanced": 3,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "user_id": 1,
+          "started_at": -1
+        },
+        "indexName": "idx_user_started",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "user_id": [],
+          "started_at": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "user_id": [
+            "[\"usr_001\", \"usr_001\"]"
+          ],
+          "started_at": [
+            "[MaxKey, MinKey]"
+          ]
+        },
+        "keysExamined": 3,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "command": {
+    "find": "playback_sessions",
+    "filter": {
+      "user_id": "usr_001"
+    },
+    "sort": {
+      "started_at": -1
+    },
+    "$db": "cineverse_db"
+  },
+  "serverInfo": {
+    "host": "62e13844b443",
+    "port": 27017,
+    "version": "7.0.48",
+    "gitVersion": "6937736f0539a5d4c8edb2970255b9369cb385a5"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "forceClassicEngine"
+  },
+  "ok": 1.0
+}
