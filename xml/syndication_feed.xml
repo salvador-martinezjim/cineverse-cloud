@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed>
+  <!-- Andromeda Pictures: formato de atributos -->
+  <distribuidora id="dist_and" nombre="Andromeda Pictures">
+    <pelicula id="mov_001" anio="2023" resolucion="4K-HDR" calificacion="8.7" duracion="132">
+      <titulo>Órbita Silenciosa</titulo>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Drama</genero>
+      </generos>
+      <director id="per_001" premio="Ariel a Mejor Dirección">Valeria Montes</director>
+      <reparto>
+        <actor id="per_101" personaje="Comandante Reyes">Andrea Salas</actor>
+        <actor id="per_104" personaje="Dr. Holt">Owen Brooks</actor>
+      </reparto>
+      <audio>
+        <pista idioma="en-US" codec="Dolby Atmos"/>
+        <pista idioma="es-MX" codec="Dolby Digital 5.1"/>
+      </audio>
+    </pelicula>
+    <pelicula id="mov_003" anio="2019" resolucion="HD-1080p" calificacion="6.8" duracion="125">
+      <titulo>La Última Frontera</titulo>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Aventura</genero>
+      </generos>
+      <director id="per_003">Marcus Hale</director>
+      <reparto>
+        <actor id="per_104" personaje="Capitán Ward">Owen Brooks</actor>
+        <actor id="per_105" personaje="Lena">Carla Benítez</actor>
+      </reparto>
+      <audio>
+        <pista idioma="en-US" codec="Dolby Digital 5.1"/>
+        <pista idioma="es-MX" codec="Dolby Digital 5.1"/>
+      </audio>
+    </pelicula>
+    <pelicula id="mov_006" anio="2020" resolucion="HD-1080p" calificacion="7.6" duracion="115">
+      <titulo>Jardines de Marte</titulo>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Romance</genero>
+      </generos>
+      <director id="per_001" premio="Ariel a Mejor Dirección">Valeria Montes</director>
+      <reparto>
+        <actor id="per_101" personaje="Inés">Andrea Salas</actor>
+        <actor id="per_102" personaje="Pablo">Rafael Duarte</actor>
+      </reparto>
+      <audio>
+        <pista idioma="es-MX" codec="Dolby Digital 5.1"/>
+        <pista idioma="en-US" codec="Dolby Digital 5.1"/>
+      </audio>
+    </pelicula>
+  </distribuidora>
+  <!-- Kaiju Media: formato de elementos anidados -->
+  <distribuidora id="dist_kai" nombre="Kaiju Media">
+    <pelicula id="mov_002">
+      <info>
+        <titulo>Neón Distante</titulo>
+        <anio>2021</anio>
+        <duracion>118</duracion>
+        <calificacion>7.9</calificacion>
+        <generos>
+          <genero>Sci-Fi</genero>
+          <genero>Thriller</genero>
+        </generos>
+      </info>
+      <equipo>
+        <director id="per_002" premio="Gran Premio Sitges">Kenji Arakawa</director>
+        <reparto>
+          <actor id="per_103" personaje="Aiko">Mei Tanaka</actor>
+          <actor id="per_104" personaje="Agente Cole">Owen Brooks</actor>
+        </reparto>
+      </equipo>
+      <specs>
+        <video>
+          <resolucion>4K-HDR</resolucion>
+        </video>
+        <audio>
+          <pista>
+            <idioma>ja-JP</idioma>
+            <codec>Dolby Atmos</codec>
+          </pista>
+          <pista>
+            <idioma>en-US</idioma>
+            <codec>Dolby Digital 5.1</codec>
+          </pista>
+        </audio>
+      </specs>
+    </pelicula>
+    <pelicula id="mov_012">
+      <info>
+        <titulo>Horizonte Cuántico</titulo>
+        <anio>2026</anio>
+        <duracion>140</duracion>
+        <calificacion>9.1</calificacion>
+        <generos>
+          <genero>Sci-Fi</genero>
+          <genero>Drama</genero>
+        </generos>
+      </info>
+      <equipo>
+        <director id="per_002" premio="Gran Premio Sitges">Kenji Arakawa</director>
+        <reparto>
+          <actor id="per_103" personaje="Yuki">Mei Tanaka</actor>
+          <actor id="per_101" personaje="Dra. Méndez">Andrea Salas</actor>
+        </reparto>
+      </equipo>
+      <specs>
+        <video>
+          <resolucion>4K-HDR</resolucion>
+        </video>
+        <audio>
+          <pista>
+            <idioma>en-US</idioma>
+            <codec>Dolby Atmos</codec>
+          </pista>
+          <pista>
+            <idioma>es-MX</idioma>
+            <codec>Dolby Atmos</codec>
+          </pista>
+          <pista>
+            <idioma>ja-JP</idioma>
+            <codec>Dolby Digital 5.1</codec>
+          </pista>
+        </audio>
+      </specs>
+    </pelicula>
+  </distribuidora>
+  <!-- Iberia Films: formato de elementos planos -->
+  <distribuidora id="dist_ibe" nombre="Iberia Films">
+    <pelicula>
+      <id>mov_004</id>
+      <titulo>Raíces de Fuego</titulo>
+      <anio>2022</anio>
+      <calificacion>8.2</calificacion>
+      <duracion_min>110</duracion_min>
+      <resolucion>4K-HDR</resolucion>
+      <genero>Drama</genero>
+      <director id="per_004" premio="Goya a Mejor Dirección">Lucía Ferrer</director>
+      <actor id="per_102" personaje="Joaquín">Rafael Duarte</actor>
+      <actor id="per_105" personaje="Marta">Carla Benítez</actor>
+      <audio codec="Dolby Atmos">es-ES</audio>
+      <audio codec="Dolby Digital 5.1">es-MX</audio>
+    </pelicula>
+  </distribuidora>
+  <!-- Northlight Studios: formato de atributos -->
+  <distribuidora id="dist_nor" nombre="Northlight Studios">
+    <pelicula id="mov_008" anio="2023" resolucion="4K-HDR" calificacion="7.4" duracion="101">
+      <titulo>Sombras del Ártico</titulo>
+      <generos>
+        <genero>Terror</genero>
+        <genero>Thriller</genero>
+      </generos>
+      <director id="per_007" premio="Méliès d'Or Fantasporto">Ingrid Solberg</director>
+      <reparto>
+        <actor id="per_106" personaje="Erik">Nils Berg</actor>
+        <actor id="per_104" personaje="Sam">Owen Brooks</actor>
+      </reparto>
+      <audio>
+        <pista idioma="en-US" codec="Dolby Atmos"/>
+        <pista idioma="no-NO" codec="Dolby Digital 5.1"/>
+      </audio>
+    </pelicula>
+    <pelicula id="mov_010" anio="2025" resolucion="4K-HDR" calificacion="6.9" duracion="122">
+      <titulo>Protocolo Génesis</titulo>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Acción</genero>
+      </generos>
+      <director id="per_005">Daniel Okafor</director>
+      <reparto>
+        <actor id="per_104" personaje="Kane">Owen Brooks</actor>
+        <actor id="per_103" personaje="Dra. Sato">Mei Tanaka</actor>
+      </reparto>
+      <audio>
+        <pista idioma="en-US" codec="Dolby Atmos"/>
+        <pista idioma="es-MX" codec="Dolby Atmos"/>
+      </audio>
+    </pelicula>
+  </distribuidora>
+</feed>
