@@ -1,0 +1,230 @@
+[
+  {
+    "_id": "mov_012",
+    "title": "Horizonte Cuántico",
+    "year": 2026,
+    "genres": [
+      "Sci-Fi",
+      "Drama"
+    ],
+    "critic_rating": 9.1,
+    "duration_min": 140,
+    "distributor": {
+      "id": "dist_kai",
+      "name": "Kaiju Media"
+    },
+    "director": {
+      "person_id": "per_002",
+      "name": "Kenji Arakawa",
+      "award": "Gran Premio Sitges"
+    },
+    "cast": [
+      {
+        "person_id": "per_103",
+        "name": "Mei Tanaka",
+        "character": "Yuki"
+      },
+      {
+        "person_id": "per_101",
+        "name": "Andrea Salas",
+        "character": "Dra. Méndez"
+      }
+    ],
+    "tech_specs": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        {
+          "language": "en-US",
+          "codec": "Dolby Atmos"
+        },
+        {
+          "language": "es-MX",
+          "codec": "Dolby Atmos"
+        },
+        {
+          "language": "ja-JP",
+          "codec": "Dolby Digital 5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "mov_001",
+    "title": "Órbita Silenciosa",
+    "year": 2023,
+    "genres": [
+      "Sci-Fi",
+      "Drama"
+    ],
+    "critic_rating": 8.7,
+    "duration_min": 132,
+    "distributor": {
+      "id": "dist_and",
+      "name": "Andromeda Pictures"
+    },
+    "director": {
+      "person_id": "per_001",
+      "name": "Valeria Montes",
+      "award": "Ariel a Mejor Dirección"
+    },
+    "cast": [
+      {
+        "person_id": "per_101",
+        "name": "Andrea Salas",
+        "character": "Comandante Reyes"
+      },
+      {
+        "person_id": "per_104",
+        "name": "Owen Brooks",
+        "character": "Dr. Holt"
+      }
+    ],
+    "tech_specs": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        {
+          "language": "en-US",
+          "codec": "Dolby Atmos"
+        },
+        {
+          "language": "es-MX",
+          "codec": "Dolby Digital 5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "mov_004",
+    "title": "Raíces de Fuego",
+    "year": 2022,
+    "genres": [
+      "Drama"
+    ],
+    "critic_rating": 8.2,
+    "duration_min": 110,
+    "distributor": {
+      "id": "dist_ibe",
+      "name": "Iberia Films"
+    },
+    "director": {
+      "person_id": "per_004",
+      "name": "Lucía Ferrer",
+      "award": "Goya a Mejor Dirección"
+    },
+    "cast": [
+      {
+        "person_id": "per_102",
+        "name": "Rafael Duarte",
+        "character": "Joaquín"
+      },
+      {
+        "person_id": "per_105",
+        "name": "Carla Benítez",
+        "character": "Marta"
+      }
+    ],
+    "tech_specs": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        {
+          "language": "es-ES",
+          "codec": "Dolby Atmos"
+        },
+        {
+          "language": "es-MX",
+          "codec": "Dolby Digital 5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "mov_002",
+    "title": "Neón Distante",
+    "year": 2021,
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "critic_rating": 7.9,
+    "duration_min": 118,
+    "distributor": {
+      "id": "dist_kai",
+      "name": "Kaiju Media"
+    },
+    "director": {
+      "person_id": "per_002",
+      "name": "Kenji Arakawa",
+      "award": "Gran Premio Sitges"
+    },
+    "cast": [
+      {
+        "person_id": "per_103",
+        "name": "Mei Tanaka",
+        "character": "Aiko"
+      },
+      {
+        "person_id": "per_104",
+        "name": "Owen Brooks",
+        "character": "Agente Cole"
+      }
+    ],
+    "tech_specs": {
+      "resolution": "4K-HDR",
+      "audio_tracks": [
+        {
+          "language": "ja-JP",
+          "codec": "Dolby Atmos"
+        },
+        {
+          "language": "en-US",
+          "codec": "Dolby Digital 5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "mov_006",
+    "title": "Jardines de Marte",
+    "year": 2020,
+    "genres": [
+      "Sci-Fi",
+      "Romance"
+    ],
+    "critic_rating": 7.6,
+    "duration_min": 115,
+    "distributor": {
+      "id": "dist_and",
+      "name": "Andromeda Pictures"
+    },
+    "director": {
+      "person_id": "per_001",
+      "name": "Valeria Montes",
+      "award": "Ariel a Mejor Dirección"
+    },
+    "cast": [
+      {
+        "person_id": "per_101",
+        "name": "Andrea Salas",
+        "character": "Inés"
+      },
+      {
+        "person_id": "per_102",
+        "name": "Rafael Duarte",
+        "character": "Pablo"
+      }
+    ],
+    "tech_specs": {
+      "resolution": "HD-1080p",
+      "audio_tracks": [
+        {
+          "language": "es-MX",
+          "codec": "Dolby Digital 5.1"
+        },
+        {
+          "language": "en-US",
+          "codec": "Dolby Digital 5.1"
+        }
+      ]
+    }
+  }
+]
